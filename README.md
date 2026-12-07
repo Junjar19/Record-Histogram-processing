@@ -74,7 +74,7 @@ Display original color image, histogram, enhanced image, and enhanced histogram 
 ### Grayscale Histogram Equalization
 
 - Original grayscale image is displayed
- ```
+ ```py
   import cv2
 import matplotlib.pyplot as plt
 
@@ -91,7 +91,7 @@ plt.show()
 ```
 
 - Histogram of original grayscale image is plotted
-```
+```py
 import cv2
 import matplotlib.pyplot as plt
 
@@ -108,7 +108,7 @@ plt.ylabel("Frequency")
 plt.show()
 ```
 - Enhanced image after histogram equalization is displayed
-```
+```py
 import cv2
 
 IMAGE_PATH = "Downloads/JET.jpg"
@@ -125,7 +125,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ``` 
 - Histogram of enhanced grayscale image shows improved contrast
-```
+```py
 import cv2
 import matplotlib.pyplot as plt
 
@@ -147,7 +147,7 @@ plt.show()
 ### Color Image Histogram Equalization
 
 - Original color image is displayed
-```
+```py
 import cv2
 import numpy as np
 
@@ -166,7 +166,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ``` 
 - Histogram of B, G, R channels is plotted
-```
+```py
 import cv2
 import matplotlib.pyplot as plt
 
@@ -194,7 +194,7 @@ plt.tight_layout()
 plt.show()
 ```
 - Enhanced image after HSV-based equalization is displayed
-```
+```py
 import cv2
 
 IMAGE_PATH = "Downloads/JET.jpg"
@@ -213,7 +213,7 @@ cv2.waitKey(0)
 cv2.destroyAllWindows()
 ``` 
 - Histogram of enhanced image shows better intensity distribution
-```
+```py
 import cv2
 import numpy as np
 
